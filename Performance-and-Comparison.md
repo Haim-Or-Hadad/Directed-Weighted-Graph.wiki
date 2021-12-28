@@ -1,4 +1,4 @@
-## Performance on largh graphs:
+## Performance on large graphs:
    Graph        | load_from_json | save | s-Path |TSP | center
 -----------------|-----------|------------------------|---------------|--------------------|--------------
 1000Nodes        | 0.0263 sec      |0.123 sec  | (55,721)   0.00999 sec|list=(7,27,734,888,576) 4.2500 sec | 8.908 sec 
