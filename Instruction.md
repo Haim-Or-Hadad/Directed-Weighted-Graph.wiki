@@ -1,6 +1,13 @@
 ## Instruction
 **instruction for using the graphical interface** <br/>
 <img src="https://user-images.githubusercontent.com/93033782/147508188-cd479101-391e-4007-84ae-5c57180a137d.png" width="600"> <br/>
+
+### How to run
+
+1. Clone the project.
+2. Go to main.py
+3. write your the commands you wish in the check function. (There are 4 examples (check0-3) of available commands in the graph.
+plot_graph fucntion will run a gui that allow you the following options.
 ### save
 <img src="https://user-images.githubusercontent.com/93033782/147509287-797b9dcd-b6e2-46f0-8b9d-ba1492c45fb3.png" width="100"> <br/>
 click on save button and a text box pop up <br/>
