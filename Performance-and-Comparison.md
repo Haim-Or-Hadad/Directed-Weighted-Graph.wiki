@@ -1,9 +1,9 @@
-## Performes of largh graphs:
+## Performance on largh graphs:
    Graph        | load_from_json | save | s-Path |TSP | center
 -----------------|-----------|------------------------|---------------|--------------------|--------------
-1000Nodes        | 0.0263 sec      |0.123 sec  | (55,721)   0.00999 sec|list=(7,27,734,888,576) 4.2500 sec |  
-10000Nodes       | 0.282 sec |1.4037 sec |        (55,5000) 0.135 sec | list=(7,1000,3301,7555,9999) 57.95708 sec |
-100000Nodes       | 5.829 sec |26.626 sec|      (55,5000) 5.5979 sec | list=(76,1060,33601,75565,99998) 1 minute 10 ms | <br/>
+1000Nodes        | 0.0263 sec      |0.123 sec  | (55,721)   0.00999 sec|list=(7,27,734,888,576) 4.2500 sec | 8.908 sec 
+10000Nodes       | 0.282 sec |1.4037 sec |        (55,5000) 0.135 sec | list=(7,1000,3301,7555,9999) 57.95708 sec | 1347.7275 sec
+100000Nodes       | 5.829 sec |26.626 sec|      (55,5000) 5.5979 sec | list=(76,1060,33601,75565,99998) 379.0762 sec | timeout<br/>
 
 comparing of load,save and shortest path between java and python on 1000 Nodes: <br/>
 <img src="https://user-images.githubusercontent.com/93033782/147558606-55559f97-0857-44c3-9a35-347567500b0d.png" width="500"> <br/>
