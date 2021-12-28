@@ -7,3 +7,5 @@ In this task we need to get files that contains list of vertexs and edges and bu
 Then we use the graph for testing and running diffrent algorithms .
 In addition the project includes a GUI that use in pygame that draws graph on the screen and run diffrent functions 
 on him. <br/>
+## Used libraries
+pygame ,easygui ,tkinter ,ctypes.wintypes, itertools
