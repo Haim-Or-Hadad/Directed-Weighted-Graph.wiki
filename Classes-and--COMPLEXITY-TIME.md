@@ -35,20 +35,18 @@ based on an two dictionary that save all the edges in the graph. <br/>
 - num_of_edge -> int
 - mc -> int <br/>
 
- Methods       | Performs | Complexity
+ Case       | Grade | Move
 --------------------------|-----------------------------------------|---------
-__init__ | create a new object of graph | O(1)
-v_size| return the number of nodes in graph |O(1)
-e_size               | return the number of edges in graph |O(1)
-get_all_v     | return a dictionary of all the nodes in the Graph |O(1)
-all_in_edges_of_node(id1: int)           | return all the nodes that enter to the node |O(1)
-all_out_edges_of_node(id1: int)  | Return all the nodes that go out from node |O(1)
-get_mc                            |Returns the current version of this graph | O(1)
-add_edge(id1: int, id2: int, weight: float)                    | Adds an edge to the graph  | O(1)
-add_node(node_id: int, pos: tuple = None)         | Adds a node to the graph | O(1)
-remove_node(node_id: int)           |  Removes a node from the graph  | O(n)
-removeEdge(node id1 :int  , node id2: int) |  Removes an edge from the graph| O(1)
-__repr__ |  print method | O(1)  <br/>
+     |          |  
+     |          |     
+     |          |     
+     |          |     
+     |          |     
+     |          |     
+     |          |     
+     |          |     
+     |          |     
+     |          |         <br/>
 
 ### GraphAlgo
 GraphAlgo is class that run algorithms on the graph. the class implement the interface **GraphAlgoInteface**.<br/>
